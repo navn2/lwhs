@@ -1,0 +1,10 @@
+apps/node/build/
+apps/node/sdkconfig
+apps/node/sdkconfig.old
+apps/node/cfg/wifi.cfg
+tests/test_vectors
+tests/linux_node
+tests/linux_tls
+__pycache__/
+*.pyc
+apps/node/main/certs/*.key.tmp

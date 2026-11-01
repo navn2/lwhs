@@ -1,0 +1,4 @@
+# Your network - edit, and keep this file out of Git
+CONFIG_LWHS_WIFI_SSID="lwhs-test"
+CONFIG_LWHS_WIFI_PASS="changeme123"
+CONFIG_LWHS_SERVER_IP="192.168.43.100"
